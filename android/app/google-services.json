@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888034076703",
+    "project_id": "cw3testing",
+    "storage_bucket": "cw3testing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888034076703:android:734cb08c980d2fd7c14d2a",
+        "android_client_info": {
+          "package_name": "com.example.cw3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD0x0Lsg3WNeulJZ1qeWTKL5aM-cXuzZ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
